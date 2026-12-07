@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Build: 7E4D1F7C -->
 <verification-metadata xmlns="https://schema.gradle.org/dependency-verification" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://schema.gradle.org/dependency-verification https://schema.gradle.org/dependency-verification/dependency-verification-1.3.xsd">
    <configuration>
       <verify-metadata>true</verify-metadata>
@@ -8,6 +9,8 @@
          <trust file=".*-sources[.]jar" regex="true" reason="Downloaded by the IDE, not used by the build"/>
          <trust file="gradle-.*-src[.]zip" regex="true" reason="Downloaded by the IDE, not used by the build"/>
          <trust version=".*-RC.*" regex="true" reason="Exclude snapshot versions"/>
+         <trust group="org[.]jetbrains[.]kotlin" name="kotlin-(stdlib|reflect)" file=".*[.](pom|module)" regex="true" reason="Read by the IDE to find the sources of the Kotlin libraries that the Gradle distribution bundles"/>
+         <trust group="org[.]apache[.]groovy|org[.]codehaus[.]groovy" file=".*[.](pom|module)" regex="true" reason="Read by the IDE to find the sources of the Groovy libraries that the Gradle distribution bundles"/>
       </trusted-artifacts>
    </configuration>
    <components>
